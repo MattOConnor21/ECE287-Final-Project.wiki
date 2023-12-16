@@ -37,7 +37,7 @@ Despite the known issue with the scoring mechanism, the project demonstrates the
 ## Media
 Gameplay Screenshot Caption: A screenshot demonstrating the gameplay of the falling notes game.
 
-Demo Video: https://youtube.com/shorts/JPL5mak56ks?feature=shared
+[Demo Video](https://youtube.com/shorts/JPL5mak56ks?feature=shared)
 
 Video Description
 As seen in the video the game is resting in an IDLE phase until switches 0 and 1 are turned on and then notes begin to fall. When the buttons corresponding to the displayed row are pressed as the note falls on the horizontal line the score is incremented. Finally, the reset feature is shown as switch 4 is turned on and then off. After being reset, the FSM continues to work as intended.
